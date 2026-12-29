@@ -3413,7 +3413,7 @@ login_gate()
 
 # ---------- UI ----------
 init()   # yahan, taaki saare helper functions pehle ban chuke hon (warna agla LR number galat aata tha)
-st.title("🚚 Bolkar LR Bharein")
+st.title("🎤 बोलकर या फॉर्म भरकर LR बनाएं")
 st.caption(comp_full())
 MENU = ["Naya LR", "Saved LR", "🧾 Bill", "🗂️ Saved Bills", "🏢 Parties", "📒 LR Register", "🚛 Tanker Report", "📊 Reports", "Company Details", "💾 Backup", "🔐 Password"]
 if st.session_state.get("_open_bill_next"):
